@@ -1,42 +1,70 @@
-# ✨ Full Stack Realtime Chat App ✨
+# 💬 Realtime Chat Application
 
-![Demo App](/frontend/public/screenshot-for-readme.png)
+A full-stack real-time messaging application built with the MERN stack, featuring live chat, online presence tracking, and secure authentication.
 
-[Video Tutorial on Youtube](https://youtu.be/ntKkVrQqBYY)
+## Overview
 
-Highlights:
+This project implements a real-time chat platform from the ground up, focusing on core engineering fundamentals: JWT-based authentication, WebSocket-driven real-time communication, and clean state management on the frontend.
 
-- 🌟 Tech stack: MERN + Socket.io + TailwindCSS + Daisy UI
-- 🎃 Authentication && Authorization with JWT
-- 👾 Real-time messaging with Socket.io
-- 🚀 Online user status
-- 👌 Global state management with Zustand
-- 🐞 Error handling both on the server and on the client
-- ⭐ At the end Deployment like a pro for FREE!
-- ⏳ And much more!
+## Tech Stack
 
-### Setup .env file
+**Frontend:** React, Zustand (state management), TailwindCSS, DaisyUI, Socket.io-client
 
-```js
-MONGODB_URI=...
-PORT=5001
-JWT_SECRET=...
+**Backend:** Node.js, Express, MongoDB (Mongoose), Socket.io, JWT, bcrypt
 
-CLOUDINARY_CLOUD_NAME=...
-CLOUDINARY_API_KEY=...
-CLOUDINARY_API_SECRET=...
+**Other:** Cloudinary (image uploads), cookie-based session handling
 
-NODE_ENV=development
+## Features
+
+- 🔐 Authentication & Authorization — secure signup/login/logout with JWT stored in httpOnly cookies, password hashing via bcrypt
+- ⚡ Real-time messaging — instant message delivery using Socket.io
+- 🟢 Online presence tracking — live online/offline status for connected users
+- 🖼️ Image sharing — upload and share images in chat via Cloudinary
+- 🗂️ Global state management — Zustand for auth state, chat state, and socket connection
+- 🛡️ Error handling — consistent error handling across both client and server
+
+## Getting Started
+
+### Prerequisites
+- Node.js
+- MongoDB Atlas account (or local MongoDB instance)
+- Cloudinary account (for image uploads)
+
+### Installation
+
+```bash
+git clone https://github.com/<your-username>/mern-chat-app.git
+cd mern-chat-app
+
+cd backend
+npm install
+
+cd ../frontend
+npm install
 ```
 
-### Build the app
+### Running Locally
 
-```shell
+```bash
+# Backend (from /backend)
+npm run dev
+
+# Frontend (from /frontend)
+npm run dev
+```
+
+### Build for Production
+
+```bash
 npm run build
 ```
 
-### Start the app
+### Start Production Server
 
-```shell
+```bash
 npm start
 ```
+
+## License
+
+This project is open source and available under the [MIT License](LICENSE).
